@@ -48,3 +48,18 @@ button.mr-reel-play:focus-visible{
   outline:2px solid #c79a6b;
   outline-offset:4px;
 }
+
+/* Download control under the reel, in the section's own palette. */
+.mr-reel .mr-reel-download{
+  margin-top:20px!important;
+  border-color:rgba(244,231,216,.34);
+  background:rgba(253,246,238,.06);
+  color:#f4e7d8;
+}
+.mr-reel .mr-reel-download:hover,
+.mr-reel .mr-reel-download:focus-visible{
+  border-color:#c79a6b;
+  background:rgba(253,246,238,.11);
+  color:#fbf2e7;
+}
+.mr-reel .mr-reel-download svg{width:18px;height:18px}
